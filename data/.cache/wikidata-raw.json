@@ -1079,6 +1079,19 @@
     "auto": true
   },
   {
+    "id": "Q1073433",
+    "name": "阿布達比廣場",
+    "nameEn": "Abu Dhabi Plaza",
+    "zhLabel": "阿布達比廣場",
+    "description": "",
+    "category": "building",
+    "prop": "P2048",
+    "size": 311,
+    "wikidataId": "Q1073433",
+    "source": "https://www.wikidata.org/wiki/Q1073433",
+    "auto": true
+  },
+  {
     "id": "Q1073495",
     "name": "卡利亞里主教座堂",
     "nameEn": "Cagliari Cathedral",
@@ -1128,6 +1141,32 @@
     "size": 25,
     "wikidataId": "Q10752400",
     "source": "https://www.wikidata.org/wiki/Q10752400",
+    "auto": true
+  },
+  {
+    "id": "Q10752766",
+    "name": "正北门",
+    "nameEn": "正北门",
+    "zhLabel": "正北门",
+    "description": "",
+    "category": "building",
+    "prop": "P2048",
+    "size": 8.71,
+    "wikidataId": "Q10752766",
+    "source": "https://www.wikidata.org/wiki/Q10752766",
+    "auto": true
+  },
+  {
+    "id": "Q10752766",
+    "name": "正北门",
+    "nameEn": "正北门",
+    "zhLabel": "正北门",
+    "description": "",
+    "category": "building",
+    "prop": "P2049",
+    "size": 17.08,
+    "wikidataId": "Q10752766",
+    "source": "https://www.wikidata.org/wiki/Q10752766",
     "auto": true
   },
   {
@@ -1258,6 +1297,19 @@
     "size": 31,
     "wikidataId": "Q1077954",
     "source": "https://www.wikidata.org/wiki/Q1077954",
+    "auto": true
+  },
+  {
+    "id": "Q10856007",
+    "name": "中野百老匯",
+    "nameEn": "Nakano Broadway",
+    "zhLabel": "中野百老匯",
+    "description": "",
+    "category": "building",
+    "prop": "P2048",
+    "size": 31,
+    "wikidataId": "Q10856007",
+    "source": "https://www.wikidata.org/wiki/Q10856007",
     "auto": true
   },
   {
@@ -5148,58 +5200,6 @@
     "auto": true
   },
   {
-    "id": "Q122324",
-    "name": "圣母升天圣殿总主教座堂",
-    "nameEn": "Archcathedral Basilica of the Assumption of the Blessed Virgin Mary in Lwów",
-    "zhLabel": "圣母升天圣殿总主教座堂",
-    "description": "",
-    "category": "building",
-    "prop": "P2049",
-    "size": 23,
-    "wikidataId": "Q122324",
-    "source": "https://www.wikidata.org/wiki/Q122324",
-    "auto": true
-  },
-  {
-    "id": "Q122324",
-    "name": "圣母升天圣殿总主教座堂",
-    "nameEn": "Archcathedral Basilica of the Assumption of the Blessed Virgin Mary in Lwów",
-    "zhLabel": "圣母升天圣殿总主教座堂",
-    "description": "",
-    "category": "building",
-    "prop": "P2048",
-    "size": 65,
-    "wikidataId": "Q122324",
-    "source": "https://www.wikidata.org/wiki/Q122324",
-    "auto": true
-  },
-  {
-    "id": "Q12256",
-    "name": "佩特任瞭望塔",
-    "nameEn": "Petřín Lookout Tower",
-    "zhLabel": "佩特任瞭望塔",
-    "description": "",
-    "category": "building",
-    "prop": "P2048",
-    "size": 58.7,
-    "wikidataId": "Q12256",
-    "source": "https://www.wikidata.org/wiki/Q12256",
-    "auto": true
-  },
-  {
-    "id": "Q12256124",
-    "name": "德基广场",
-    "nameEn": "Deji Plaza Phase 2",
-    "zhLabel": "德基广场",
-    "description": "",
-    "category": "building",
-    "prop": "P2048",
-    "size": 324,
-    "wikidataId": "Q12256124",
-    "source": "https://www.wikidata.org/wiki/Q12256124",
-    "auto": true
-  },
-  {
     "id": "Q1010089",
     "name": "奧索戈沃山脈",
     "nameEn": "Osogovo",
@@ -5526,9 +5526,9 @@
   },
   {
     "id": "Q1157658",
-    "name": "大雪山 (北海道)",
+    "name": "大雪山",
     "nameEn": "Daisetsuzan Volcanic Group",
-    "zhLabel": "大雪山 (北海道)",
+    "zhLabel": "大雪山",
     "description": "",
     "category": "mountain",
     "prop": "P2049",
@@ -5566,7 +5566,7 @@
   {
     "id": "Q116285",
     "name": "弗鲁什卡山",
-    "nameEn": "Fruška Gora",
+    "nameEn": "Fruška gora",
     "zhLabel": "弗鲁什卡山",
     "description": "塞尔维亚的山峰",
     "category": "mountain",
@@ -6383,19 +6383,6 @@
     "auto": true
   },
   {
-    "id": "Q155197",
-    "name": "中西伯利亞高原",
-    "nameEn": "Central Siberian Plateau",
-    "zhLabel": "中西伯利亞高原",
-    "description": "",
-    "category": "mountain",
-    "prop": "P2049",
-    "size": 2000000,
-    "wikidataId": "Q155197",
-    "source": "https://www.wikidata.org/wiki/Q155197",
-    "auto": true
-  },
-  {
     "id": "Q1556007",
     "name": "白山山脈",
     "nameEn": "White Mountains",
@@ -6991,19 +6978,6 @@
     "size": 18000,
     "wikidataId": "Q2116298",
     "source": "https://www.wikidata.org/wiki/Q2116298",
-    "auto": true
-  },
-  {
-    "id": "Q211778",
-    "name": "湖区",
-    "nameEn": "Lake District",
-    "zhLabel": "湖区",
-    "description": "",
-    "category": "mountain",
-    "prop": "P2049",
-    "size": 55000,
-    "wikidataId": "Q211778",
-    "source": "https://www.wikidata.org/wiki/Q211778",
     "auto": true
   },
   {
@@ -7723,9 +7697,9 @@
   },
   {
     "id": "Q3641101",
-    "name": "布勞山 (南非山脈)",
+    "name": "布勞山",
     "nameEn": "Blouberg",
-    "zhLabel": "布勞山 (南非山脈)",
+    "zhLabel": "布勞山",
     "description": "",
     "category": "mountain",
     "prop": "P2049",
@@ -8516,10 +8490,10 @@
   },
   {
     "id": "Q574528",
-    "name": "哥倫比亞山脈 (北美洲)",
+    "name": "哥倫比亞山脈",
     "nameEn": "Columbia Mountains",
-    "zhLabel": "哥倫比亞山脈 (北美洲)",
-    "description": "",
+    "zhLabel": "哥倫比亞山脈",
+    "description": "北美洲",
     "category": "mountain",
     "prop": "P2049",
     "size": 493000,
@@ -9205,9 +9179,9 @@
   },
   {
     "id": "Q7511668",
-    "name": "聖克魯斯山脈 (危地馬拉)",
+    "name": "聖克魯斯山脈",
     "nameEn": "Sierra de Santa Cruz",
-    "zhLabel": "聖克魯斯山脈 (危地馬拉)",
+    "zhLabel": "聖克魯斯山脈",
     "description": "",
     "category": "mountain",
     "prop": "P2049",
@@ -11210,7 +11184,7 @@
     "name": "多爾根湖 (濱湖多爾根)",
     "nameEn": "Dolgener See",
     "zhLabel": "多爾根湖 (濱湖多爾根)",
-    "description": "德国湖泊",
+    "description": "濱湖多爾根",
     "category": "lake",
     "prop": "P2049",
     "size": 1300,
@@ -11431,7 +11405,7 @@
     "name": "弗拉赫湖 (梅克倫堡湖區縣)",
     "nameEn": "Flacher See",
     "zhLabel": "弗拉赫湖 (梅克倫堡湖區縣)",
-    "description": "",
+    "description": "梅克倫堡湖區縣",
     "category": "lake",
     "prop": "P2049",
     "size": 618,
@@ -13300,10 +13274,10 @@
   },
   {
     "id": "Q14681604",
-    "name": "大熊湖 (加利福尼亞州湖泊)",
+    "name": "大熊湖",
     "nameEn": "Big Bear Lake",
-    "zhLabel": "大熊湖 (加利福尼亞州湖泊)",
-    "description": "",
+    "zhLabel": "大熊湖",
+    "description": "加利福尼亞州湖泊",
     "category": "lake",
     "prop": "P2049",
     "size": 4000,
@@ -14523,7 +14497,7 @@
   {
     "id": "Q1553333",
     "name": "古根貝格湖",
-    "nameEn": "古根貝格湖",
+    "nameEn": "Guggenberger See",
     "zhLabel": "古根貝格湖",
     "description": "德国湖泊",
     "category": "lake",
@@ -17240,7 +17214,7 @@
   {
     "id": "Q13028",
     "name": "北河三",
-    "nameEn": "Pollux",
+    "nameEn": "北河三",
     "zhLabel": "北河三",
     "description": "位于北天双子座的一颗恒星",
     "category": "star",
@@ -17253,7 +17227,7 @@
   {
     "id": "Q13028",
     "name": "北河三",
-    "nameEn": "Pollux",
+    "nameEn": "北河三",
     "zhLabel": "北河三",
     "description": "位于北天双子座的一颗恒星",
     "category": "star",
@@ -19437,7 +19411,7 @@
   {
     "id": "Q194394",
     "name": "天苑四",
-    "nameEn": "天苑四",
+    "nameEn": "Epsilon Eridani",
     "zhLabel": "天苑四",
     "description": "在南部的波江座星",
     "category": "star",
@@ -19450,7 +19424,7 @@
   {
     "id": "Q194394",
     "name": "天苑四",
-    "nameEn": "天苑四",
+    "nameEn": "Epsilon Eridani",
     "zhLabel": "天苑四",
     "description": "在南部的波江座星",
     "category": "star",
@@ -19827,7 +19801,7 @@
   {
     "id": "Q242272",
     "name": "天大将军三",
-    "nameEn": "51 Andromedae",
+    "nameEn": "天大将军三",
     "zhLabel": "天大将军三",
     "description": "",
     "category": "star",
@@ -19840,7 +19814,7 @@
   {
     "id": "Q242272",
     "name": "天大将军三",
-    "nameEn": "51 Andromedae",
+    "nameEn": "天大将军三",
     "zhLabel": "天大将军三",
     "description": "",
     "category": "star",
